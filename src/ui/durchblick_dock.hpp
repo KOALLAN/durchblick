@@ -20,4 +20,9 @@ public:
     ~DurchblickDock();
 
     Durchblick* GetDurchblick() { return db; }
+
+    // Without these the dock reports no size, OBS restores the floating dock
+    // with (almost) zero size and Qt never maps its window, so it never shows up
+    QSize sizeHint() const override { return QSize(480, 270); }
+    QSize minimumSizeHint() const override { return QSize(160, 90); }
 };

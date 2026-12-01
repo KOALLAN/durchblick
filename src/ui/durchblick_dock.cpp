@@ -38,6 +38,7 @@ DurchblickDock::DurchblickDock(QWidget* parent)
 {
     setWindowTitle("Durchblick");
     setObjectName("DurchblickDock");
+    setMinimumSize(160, 90);
 
     // This widget is directly embedded in the OBS dock created by
     // obs_frontend_add_dock_by_id, so it manages its own content
