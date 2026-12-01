@@ -135,7 +135,8 @@ void Load()
         if (layouts.size() > 1) {
             dbdock->GetDurchblick()->Load(layouts[1].toObject());
         } else {
-            dbdock->setVisible(false);
+            // Don't hide the dock content here: its visibility is owned by the
+            // OBS dock that wraps it, hiding it leaves the panel blank on first use
             dbdock->GetDurchblick()->GetLayout()->CreateDefaultLayout();
         }
     }
